@@ -1,12 +1,12 @@
 {
   "region_id": "london",
-  "generated_at": "2026-11-30T19:21:24.591950+00:00",
+  "generated_at": "2026-12-02T02:44:13.038413+00:00",
   "input_mode": "official",
   "borough_count": 33,
-  "school_count_total": 2247,
+  "school_count_total": 2248,
   "quality_counts": {
     "complete": 2179,
-    "partial": 68,
+    "partial": 69,
     "poor": 0
   },
   "areas": [
@@ -314,10 +314,10 @@
       "label": "London Borough of Merton",
       "area_type": "borough",
       "la_code": 315,
-      "school_count": 51,
+      "school_count": 52,
       "quality_counts": {
         "complete": 47,
-        "partial": 4,
+        "partial": 5,
         "poor": 0
       },
       "status_url": "./data/merton-status.json"
